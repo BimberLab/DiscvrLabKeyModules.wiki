@@ -26,4 +26,6 @@ rm doBuild.sh
 
 ```
 
-Ensure the build works, and that you can start the server. I highly recommend Intellij for working with Labkey (https://www.jetbrains.com/idea/). You can get a free student license.   
+3. Ensure the build works, and that you can start the server. I highly recommend Intellij for working with Labkey (https://www.jetbrains.com/idea/). You can get a free student license.   
+
+4. The selenium automated tests are a useful tool to create a local development environment. See here for instructions here, specifically for Functional Tests: https://www.labkey.org/Documentation/wiki-page.view?name=runningTests. 
